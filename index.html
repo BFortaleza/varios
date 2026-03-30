@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen de Depósitos - Perez Zuazo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Librería para generar PDF directamente -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" xintegrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        @media print {
+            .no-print { display: none; }
+            body { padding: 0; background: white; }
+            .container { max-width: 100%; width: 100%; border: none; shadow: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 md:p-8 font-sans">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-lg overflow-hidden container border border-gray-200">
+        <!-- Encabezado Estilo Extracto -->
+        <div class="bg-blue-900 text-white p-6">
+            <div class="flex justify-between items-start">
+                <div>
+                    <h1 class="text-2xl font-bold uppercase tracking-wide">Extracto de Control de Ahorro</h1>
+                    <p class="text-blue-200 text-sm mt-1">Plan de Ahorro Personalizado</p>
+                </div>
+                <div class="text-right">
+                    <p class="font-semibold">Cuenta: 10000057793933</p>
+                    <p class="text-sm opacity-80">Gestión: 2025 - 2026</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Datos del Titular -->
+        <div class="p-6 border-b border-gray-100 bg-gray-50">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <p class="text-xs text-gray-500 uppercase font-bold">Titular de la Cuenta</p>
+                    <p class="text-lg font-medium">PEREZ ZUAZO MARIA EUGEΝΙΑ</p>
+                </div>
+                <div class="md:text-right">
+                    <p class="text-xs text-gray-500 uppercase font-bold">Criterio de Ahorro</p>
+                    <p class="text-sm">Dic 24 (400 Bs) | Ene 25+ (500 Bs/mes)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla de Movimientos -->
+        <div class="p-0 overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-gray-200 text-gray-700 uppercase text-xs">
+                        <th class="px-6 py-3 border-b">Periodo</th>
+                        <th class="px-6 py-3 border-b">Descripción</th>
+                        <th class="px-6 py-3 border-b text-right">Meta (Bs)</th>
+                        <th class="px-6 py-3 border-b text-right">Real (Bs)</th>
+                        <th class="px-6 py-3 border-b text-right">Diferencia</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm">
+                    <!-- Dic 2024 -->
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Dic 2024</td>
+                        <td class="px-6 py-3 text-gray-600 italic">Depósito Solicitado</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-green-600 font-bold">0.00</td>
+                    </tr>
+                    <!-- 2025 -->
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Ene 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b bg-red-50">
+                        <td class="px-6 py-3 font-medium text-red-700">Feb 2025</td>
+                        <td class="px-6 py-3 text-red-600 font-bold uppercase">No Realizado</td>
+                        <td class="px-6 py-3 text-right text-red-700">500.00</td>
+                        <td class="px-6 py-3 text-right text-red-700">0.00</td>
+                        <td class="px-6 py-3 text-right text-red-700 font-bold">-500.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Mar 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right text-green-600 font-bold">0.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Abr 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">May 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">450.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-50.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Jun 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Jul 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Ago 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b bg-red-50">
+                        <td class="px-6 py-3 font-medium text-red-700">Sep 2025</td>
+                        <td class="px-6 py-3 text-red-600 font-bold uppercase">No Realizado</td>
+                        <td class="px-6 py-3 text-right text-red-700">500.00</td>
+                        <td class="px-6 py-3 text-right text-red-700">0.00</td>
+                        <td class="px-6 py-3 text-right text-red-700 font-bold">-500.00</td>
+                    </tr>
+                    <tr class="border-b bg-red-50">
+                        <td class="px-6 py-3 font-medium text-red-700">Oct 2025</td>
+                        <td class="px-6 py-3 text-red-600 font-bold uppercase">No Realizado</td>
+                        <td class="px-6 py-3 text-right text-red-700">500.00</td>
+                        <td class="px-6 py-3 text-right text-red-700">0.00</td>
+                        <td class="px-6 py-3 text-right text-red-700 font-bold">-500.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Nov 2025</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">450.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-50.00</td>
+                    </tr>
+                    <tr class="border-b bg-red-50">
+                        <td class="px-6 py-3 font-medium text-red-700">Dic 2025</td>
+                        <td class="px-6 py-3 text-red-600 font-bold uppercase">No Realizado</td>
+                        <td class="px-6 py-3 text-right text-red-700">500.00</td>
+                        <td class="px-6 py-3 text-right text-red-700">0.00</td>
+                        <td class="px-6 py-3 text-right text-red-700 font-bold">-500.00</td>
+                    </tr>
+                    <!-- 2026 -->
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Ene 2026</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right text-green-600 font-bold">0.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Feb 2026</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">400.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-100.00</td>
+                    </tr>
+                    <tr class="border-b">
+                        <td class="px-6 py-3 font-medium">Mar 2026</td>
+                        <td class="px-6 py-3 text-gray-600">Depósito a Cuenta</td>
+                        <td class="px-6 py-3 text-right">500.00</td>
+                        <td class="px-6 py-3 text-right">450.00</td>
+                        <td class="px-6 py-3 text-right text-orange-600">-50.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Resumen de Totales -->
+        <div class="p-6 bg-gray-50 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-4 border border-gray-200 rounded shadow-sm">
+                <p class="text-xs text-gray-500 font-bold uppercase">Total Meta Acumulada</p>
+                <p class="text-2xl font-bold text-blue-900">7,900.00 Bs</p>
+            </div>
+            <div class="bg-white p-4 border border-gray-200 rounded shadow-sm">
+                <p class="text-xs text-gray-500 font-bold uppercase">Total Real Depositado</p>
+                <p class="text-2xl font-bold text-green-600">5,150.00 Bs</p>
+            </div>
+            <div class="bg-red-600 p-4 border border-red-700 rounded shadow-sm text-white">
+                <p class="text-xs opacity-80 font-bold uppercase">Monto Total Faltante</p>
+                <p class="text-2xl font-bold">2,750.00 Bs</p>
+            </div>
+        </div>
+
+        <!-- Pie de Página -->
+        <div class="p-6 text-center text-gray-400 text-xs italic">
+            Este documento es un resumen de control interno basado en el extracto de movimientos de Banco Unión S.A. al 29/03/2026.
+        </div>
+    </div>
+
+    <!-- Botones Flotantes (No se imprimen) -->
+    <div class="max-w-4xl mx-auto mt-8 flex justify-center no-print">
+        <button onclick="generarPDF()" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold shadow-lg transition duration-200 flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zm0 8H7v4h6v-4z" clip-rule="evenodd" />
+            </svg>
+            Descargar PDF
+        </button>
+    </div>
+
+    <script>
+        function generarPDF() {
+            // Selecciona el contenedor principal que queremos en el PDF
+            const elemento = document.querySelector('.container');
+            
+            // Opciones de configuración para el PDF
+            const opciones = {
+              margin:       [0.5, 0.5, 0.5, 0.5],
+              filename:     'Extracto_Ahorro_Perez_Zuazo.pdf',
+              image:        { type: 'jpeg', quality: 0.98 },
+              html2canvas:  { scale: 2 }, // Mayor escala para mejor resolución
+              jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+            };
+            
+            // Genera y descarga el archivo PDF
+            html2pdf().set(opciones).from(elemento).save();
+        }
+    </script>
+</body>
+</html>
